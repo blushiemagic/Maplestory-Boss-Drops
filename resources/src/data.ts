@@ -630,7 +630,7 @@ const bossList = Object.freeze({
             normal: Object.freeze({
                 loots: Object.freeze({
                     android_shared: Object.freeze({ nameOverride: 'Maleficroid' }),
-                    ring_box_5: Object.freeze({}),
+                    ring_box_4: Object.freeze({}),
                     ring_stone: Object.freeze({})
                 })
             }),
