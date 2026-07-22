@@ -690,6 +690,28 @@ const bossList = Object.freeze({
                 })
             })
         })
+    }),
+    jupiter: Object.freeze({
+        name: 'Jupiter',
+        maxPartySize: 3,
+        difficulties: Object.freeze({
+            normal: Object.freeze({
+                loots: Object.freeze({
+                    android_shared: Object.freeze({ nameOverride: 'Jupiteroid' }),
+                    ring_box_5: Object.freeze({}),
+                    ring_stone_2: Object.freeze({})
+                })
+            }),
+            hard: Object.freeze({
+                loots: Object.freeze({
+                    eternal_armor: Object.freeze({ nameOverride: 'Eternal Twisted Armor Box' }),
+                    android_shared: Object.freeze({ nameOverride: 'Jupiteroid' }),
+                    brilliant: Object.freeze({ nameOverride: 'Original Sin of Pride' }),
+                    ring_box_5: Object.freeze({}),
+                    ring_stone_2: Object.freeze({})
+                })
+            })
+        })
     })
 });
 export type BossType = keyof typeof bossList;
