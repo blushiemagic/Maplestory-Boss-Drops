@@ -26,8 +26,6 @@ export interface LootEntry extends Partial<Record<LootSlotType, number>> {
     unknown: Readonly<Record<string, string>>;
 }
 
-const maxDrop: number[] = [ 400, 500 ];
-
 type TrialType = 'adjusted' | 'clears' | 'clears_adjusted' | 'drop' | 'equip' | 'personal' | 'personal_equip' | LootSlotType;
 
 export class LootHistory {

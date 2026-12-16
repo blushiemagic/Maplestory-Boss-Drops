@@ -41,6 +41,51 @@ export function getMaxDroprate(date: Date): number {
     }
 }
 
+const oldThresholds = [
+    [0.16, 0.1642],
+    [0.39, 0.397],
+    [0.4, 0.6124],
+    [0.62, 0.6298],
+    [0.63, 0.6412],
+    [0.86, 0.8626],
+    [1.09, 1.0955],
+    [1.1, 1.3109],
+    [1.32, 1.3283],
+    [1.33, 1.401],
+    [1.56, 1.5611],
+    [1.79, 1.794],
+    [1.8, 2.0094],
+    [2.02, 2.0268],
+    [2.03, 2.1325],
+    [2.25, 2.2596],
+    [2.26, 2.271],
+    [2.49, 2.4925],
+    [2.5, 2.7079],
+    [2.72, 2.7253],
+    [2.73, 2.8516],
+    [2.95, 2.9581],
+    [2.96, 3.0056],
+    [3.19, 3.191],
+    [3.2, 3.4064],
+    [3.42, 3.4238],
+    [3.43, 3.5641],
+    [3.65, 3.6566],
+    [3.66, 3.7293],
+    [3.88, 3.8894],
+    [3.89, 3.9008],
+    [3.9, 4.1049],
+    [4.12, 4.1223],
+    [4.13, 4.2729],
+    [4.35, 4.3551],
+    [4.36, 4.4464],
+    [4.58, 4.5879],
+    [4.59, 4.6249],
+    [4.6, 4.8034],
+    [4.82, 4.8208],
+    [4.83, 4.9792],
+    [5.05, 5.0536]
+];
+
 export interface LootSlot {
     readonly name: string;
     readonly equip: boolean;
@@ -639,6 +684,33 @@ const bossList = Object.freeze({
                     eternal_armor: Object.freeze({ nameOverride: 'Eternal Armor of Radiance Box' }),
                     android_shared: Object.freeze({ nameOverride: 'Maleficroid' }),
                     brilliant: Object.freeze({ nameOverride: 'Blissful Nightmare' }),
+                    ring_box_5: Object.freeze({}),
+                    ring_stone_2: Object.freeze({})
+                })
+            })
+        })
+    }),
+    bellona: Object.freeze({
+        name: 'Bellona',
+        maxPartySize: 3,
+        difficulties: Object.freeze({
+            easy: Object.freeze({
+                loots: Object.freeze({
+                    ring_box_4: Object.freeze({})
+                })
+            }),
+            normal: Object.freeze({
+                loots: Object.freeze({
+                    android_shared: Object.freeze({ nameOverride: 'Bellonaroid' }),
+                    ring_box_4: Object.freeze({}),
+                    ring_stone: Object.freeze({})
+                })
+            }),
+            hard: Object.freeze({
+                loots: Object.freeze({
+                    eternal_armor: Object.freeze({ nameOverride: 'Berserk Eternal Armor Box' }),
+                    android_shared: Object.freeze({ nameOverride: 'Bellonaroid' }),
+                    brilliant: Object.freeze({ nameOverride: 'Sanguinary Spirit '}),
                     ring_box_5: Object.freeze({}),
                     ring_stone_2: Object.freeze({})
                 })
